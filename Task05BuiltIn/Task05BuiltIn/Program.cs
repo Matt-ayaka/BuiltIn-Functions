@@ -1,0 +1,1 @@
+﻿Console.WriteLine(Math.Max(15,42));
